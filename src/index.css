@@ -1,0 +1,1210 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Montserrat", sans-serif;
+    background: #EAEAEA;
+}
+
+.wrapper {
+    display: grid;
+    justify-content: center;
+}
+
+.container {
+    max-width: 1,440px;
+    max-height: 1,240px;
+}
+
+/* headerrr */
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    max-width: 1135px;
+    max-height: 60px;
+}
+
+.logo-post {
+    display: flex;
+    gap: 40px;
+    margin-top: 18px;
+}
+
+.logo-text {
+    font-weight: 700;
+    font-size: 25px;
+    font-style: Bold;
+}
+
+.post {
+    display: flex;
+    gap: 16px;
+}
+
+.phone {
+    height: 21px;
+    width: 15px;
+    cursor: pointer;
+}
+
+.arrow {
+    height: 5px;
+    width: 8px;
+    margin-top: 6px;
+    cursor: pointer;
+}
+
+.desc-top {
+    display: flex;
+    gap: 10px;
+    padding-top: 10px;
+}
+
+.favourites {
+    width: 23px;
+    height: 21px;
+    cursor: pointer;
+}
+
+.favourites:hover {
+    width: 24px;
+    height: 22px;
+    cursor: pointer;
+    transition: all 0.1s;
+}
+
+.basket {
+    width: 23px;
+    height: 23px;
+    cursor: pointer;
+}
+
+.basket:hover {
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+    transition: all 0.1s;
+}
+
+/* ------------- */
+
+.banner {
+    background: #101010;
+    display: flex;
+    justify-content: space-around;
+    margin-top: 30px;
+
+    width: 1135px;
+    height: 222px;
+    border-radius: 30px;
+    padding-left: 165px;
+    padding-right: 140px;
+}
+
+.banners-text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.banners-text > p{
+    color: white;
+    font-weight: 600;
+    font-size: 30px;
+}
+
+.banners-iphone {
+    display: flex;
+    flex-direction: block;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 28px;
+}
+
+.ban-image {
+    width: 346px;
+    height: 250px;
+    object-fit: cover;
+    object-position: 0 0;
+}
+
+/* ------------------------ */
+
+.phone-cases {
+    display: flex;
+    flex-direction: column;
+    margin-top: 50px;
+}
+
+.phone-cases > p {
+    padding-bottom: 16px;
+    color: #838383;
+}
+
+.cases {
+    width: 1135px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.white-backround1 {
+    width: 350px;
+    height: 407.65px;
+    background: #FFFFFF;
+    border-radius: 30px;
+
+    display: grid;
+    justify-content: center;
+    padding-top: 30px;
+}
+
+.white-backround {
+    width: 350px;
+    height: 407.65px;
+    background: #FFFFFF;
+    border-radius: 30px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+
+.case-img {
+    width: 151px;
+    height: 292px;
+    
+    display: grid;
+    align-items: center;
+    justify-content: center;
+}
+
+.name {
+    color: #1C1C27;
+    font-weight: 600;
+    font-size: 17px;
+
+    margin-top: 20px;
+    padding-left: 30px;
+}
+
+/* ------------------ */
+
+.earphone {
+    width: 1135px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.img-price-rating {
+    display: grid;
+    justify-content: center;
+    align-items: center;
+}
+
+.row-1 {
+    display: flex;
+    justify-content: space-between;
+}
+
+.row-2 {
+    display: flex;
+    justify-content: space-between;
+}
+
+.apple-earphone > p {
+    margin-top: 20px;
+    padding-bottom: 16px;
+    color: #838383;
+}
+
+.earphone-photo {
+    width: 219.61px;
+    height: 237.45px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 38vh;
+    width: 40vh;
+}
+
+.apple-earphone-img {
+    width: 219.61px;
+    height: 237.45px;
+
+    position: relative;
+    transform: translateX(22px);
+}
+
+.apple-earphone-img-3 {
+    width: 219px;
+    height: auto;
+
+    position: relative;
+    transform: translateX(25px);
+}
+
+.like {
+    padding-left: 14px;
+
+    cursor: pointer;
+}
+
+.like-img {
+    width: 20px;
+    height: 18.48px;
+}
+
+.name-price1 {
+    width: 307px;
+    height: 28px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.earphone-name {
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.name-price2 {
+    padding-left: 16px;
+    width: 330px;
+    height: 28px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.prices {
+    height: 46px;
+    padding-top: 25px;
+}
+
+.price {
+    color: #FFA542;
+    font-weight: 600;
+}
+
+.price.red {
+    color: #DF6464;
+    font-weight: 600;
+}
+
+.price-2 {
+    color: #FFA542;
+    text-decoration: line-through #FFA542;
+    font-weight: 600;
+    font-size: 14.38px;
+}
+
+.price-2.red {
+    color: #AAAAAA;
+    text-decoration: line-through red;
+    font-weight: 600;
+    font-size: 14.38px;
+}
+
+.discount.red {
+    color: #DF6464;
+    font-weight: 600;
+}
+
+.rating {
+    height: 44px;
+}
+
+.rating2 {
+    height: 44px;
+    padding-left: 16px;
+}
+
+
+.rating-img {
+    width: 23.33px;
+    height: 21.96px;
+}
+
+.rating > p {
+    color: #838383;
+    font-size: 17px;
+}
+
+/* ------------------Wireless headphones */
+
+.wireless {
+    width: 1135px;
+    display: flex;
+    justify-content: space-between;
+
+    margin-bottom: 40px;
+}
+
+.like-2 {
+    padding-left: 10px;
+    padding-right: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+}
+
+.like-wireless {
+    display: grid;
+    justify-content: start;
+}
+
+.like-wireless1 {
+    padding-left: 12px;
+}
+
+.apple-img {
+    width: 25px;
+    height: 31px;
+}
+
+.wireless-headphones > p {
+    margin-top: 20px;
+    padding-bottom: 16px;
+    color: #838383;
+}
+
+.wireless-img {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 38vh;
+    width: 50vh;
+}
+
+.wireless-img > img {
+    width: 219.61px;
+    height: 237.45px;
+}
+
+/* footer */
+
+.footer {
+    width: 1135px;
+    height: 149px;
+    padding: 24px;
+    border-top-left-radius: 30px;
+    border-top-right-radius: 30px;
+    background: #FFFFFF;
+
+    display: flex;
+    justify-content: space-between;
+}
+
+.links-text-languages {
+    width: 427px;
+    height: 82.2px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.link {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.link > a {
+    font-weight: 400;
+    font-size: 17px;
+    text-decoration: none;
+    color: black;
+}
+
+.link-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.link-text > p {
+    font-weight: 400;
+    font-size: 17px;
+}
+
+.languages {
+    display: flex;
+    gap: 12px;
+    width: 152px;
+}
+
+.language {
+    font-weight: 500;
+    font-size: 15px;
+}
+
+.language-2 {
+    font-weight: 700;
+    font-size: 15px;
+    color: #FFA542;
+}
+
+.contacts {
+    display: flex;
+    justify-content: space-between;
+    width: 171px;
+    height: 30.1px;
+}
+
+/* empty-busket */
+
+.empty-basket {
+    max-width: 1,440px;
+    max-height: 900px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.cods {
+    width: 540px;
+    height: 504px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.empty-b-img {
+    margin-bottom: 14px;
+}
+
+.emp-basket-img {
+    width: 409.88px;
+    height: 315px;
+}
+
+.basket-emp-header {
+    font-weight: 500;
+    font-size: 30px;
+    text-align: center;
+}
+
+.basket-emp-text {
+    font-family: "Manrope";
+    color: #838383;
+    font-size: 20px;
+    font-weight: 400;
+    text-align: center;
+}
+
+.basket-emp-btn {
+    margin-top: 14px;
+    background: #101010;
+    width: 540px;
+    height: 65px;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+}
+
+.basket-emp-btn:hover {
+    background: #1C1C27;
+    transition: all 0.1s;
+    width: 542px;
+    height: 67px;
+}
+
+.basket-emp-btn:active {
+    width: 546px;
+    height: 71px;
+}
+
+.basket-emp-btn > p {
+    color: #FFFFFF;
+    font-weight: 600;
+    font-size: 20px;
+}
+
+/* ------------ */
+
+.empty-basket-result {
+    max-width: 1,440px;
+    max-height: 1,240px;
+    display: flex;
+    gap: 10px;
+    justify-content: space-between;
+    margin-top: 40px;
+    margin-bottom: 100px;
+}
+
+.empty-basket-result-left {
+    display: grid;
+    gap: 10px;
+}
+
+.empty-basket-result-left > p {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+    font-size: 20px;
+    letter-spacing: 0%;
+    line-height: 100%;
+}
+
+.product {
+    width: 633px;
+    height: 218px;
+    background: #FFFFFF;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    border-radius: 30px;
+}
+
+.product > div {
+    display: grid;
+    align-items: center;
+}
+
+.product-img {
+    display: flex;
+    gap: 50px;
+    align-items: center;
+}
+
+.prd {
+    width: 146px;
+    height: 136px;
+}
+
+.name-prices {
+    display: grid;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.product-name {
+    width: 300px;
+}
+
+.product-name > p {
+    color: #1C1C27;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 500;
+    font-size: 17px;
+}
+
+.product-price {
+    width: 300px;
+}
+
+.product-price > p {
+    color: #AAAAAA;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+    font-size: 15px;
+}
+
+.things-price {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+    width: 590px;
+}
+
+.minus {
+    width: 30px;
+    height: 30px;
+}
+
+.plus {
+    width: 30px;
+    height: 30px;
+}
+
+.product-price2 > p {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+    font-size: 15px;
+}
+
+.product-thing {
+    display: flex;
+    gap: 20px;
+}
+
+.product-thing > p {
+    margin-top: 6px;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+    font-size: 17px;
+}
+
+/* deliveryyy */
+
+.delivery {
+    width: 633px;
+    height: 288px;
+    border-radius: 30px;
+    background: #FFFFFF;
+    padding: 10px;
+    display: grid;
+    justify-content: center;
+}
+
+.delivery > div {
+    display: grid;
+    align-items: center;
+}
+
+.header-map > p {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+    font-size: 20px;
+}
+
+.delivery-img {
+    padding-top: 14px;
+    width: 584.94px;
+    height: 173px;
+    border-radius: 10px;
+}
+
+.delivery-kategories {
+    display: flex;
+    justify-content: space-between;
+}
+
+.delivery-functions {
+    display: flex;
+    justify-content: space-between;
+    width: 164px;
+}
+
+.delivery-logo {
+    width: 21.1px;
+    height: 13px;
+}
+
+.down-arrow-div {
+    padding-right: 110px;
+}
+
+.down-arrow {
+    width: 14px;
+    height: 8px;
+    margin-top: 4px;
+}
+
+.delivery-price-text {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 500;
+    font-size: 15px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+.delivery-price > p {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+    font-size: 15px;
+}
+
+/* ----------------- */
+
+.empty-basket-result-right {
+    padding-top: 30px;
+}
+
+.result {
+    background: #FFFFFF;
+    width: 348px;
+    height: 114px;
+    border-radius: 30px;
+    padding: 20px;
+    position: relative;
+}
+
+.result-price {
+    display: flex;
+    justify-content: space-between;
+}
+
+.result-price > p {
+    font-family: "Montserrat", sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.result-btn {
+    position: absolute;
+    transform: translateX(-19px);
+}
+
+.result-btn > button {
+    background: #101010;
+    color: #FFFFFF;
+    font-size: 17px;
+    font-weight: 600;
+    width: 347.6px;
+    height: 65px;
+    border-radius: 20px;
+    border: none;
+    transform: translateY(12px);
+    cursor: pointer;
+}
+
+.result-btn > button:hover {
+    background: #101010;
+    color: #FFFFFF;
+    font-size: 17px;
+    font-weight: 600;
+    width: 348.6px;
+    height: 66px;
+    border-radius: 20px;
+    border: none;
+    transform: translateY(12px);
+    cursor: pointer;
+    transition: all 0.1s;
+}
+
+
+/* ------------------- */
+
+.making-order {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+
+    margin-top: 20px;
+    margin-bottom: 100px;
+    padding: 20px;
+    max-width: 1,440px;
+    max-height: 1,240px;
+}
+
+.order-left {
+    background: #FFFFFF;
+    width: 445px;
+    height: 513px;
+    display: grid;
+    justify-content: center;
+
+    padding: 30px;
+    border-radius: 30px;
+}
+
+.order-delivery-price {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 20px;
+}
+
+.order-delivery-text {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+    font-size: 17px;
+}
+
+.order-price {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 500;
+    font-size: 15px;
+}
+
+.order-delivery-img {
+    height: 150px;
+    display: grid;
+    align-items: center;
+}
+
+.delivery-img2 {
+    width: 375px;
+    height: 146px;
+    border-radius: 10px;
+}
+
+.address {
+    display: grid;
+    gap: 8px;
+}
+
+.address-text-logo {
+    display: flex;
+    gap: 10px;
+    padding-left: 8px;
+}
+
+.address-logo-img {
+    width: 20px;
+    height: 22px;
+}
+
+.address-text {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 500;
+    font-size: 15px;
+    line-height: 100%;
+}
+
+.address-city-street {
+    display: grid;
+    gap: 4px;
+    width: 368px;
+    position: relative;
+}
+
+.address-down-arrow {
+    width: 15px;
+    height: 7px;
+    position: absolute;
+    transform: translateX(342px);
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+.input {
+    color: #8E8E8E;
+    background: #D6D6D6;
+    border: none;
+    border-radius: 15px;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 500;
+    font-size: 15px;
+    padding: 14px;
+
+
+    width: 368px;
+    height: 45px;
+}
+
+.input2 {
+    color: #8E8E8E;
+    background: #D6D6D6;
+    border: none;
+    border-radius: 15px;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 500;
+    font-size: 15px;
+    padding: 14px;
+
+
+    width: 368px;
+    height: 45px;
+}
+
+.address2 {
+    display: grid;
+    gap: 8px;
+}
+
+.home-flat-entrance {
+    width: 368px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.address-redaction1 {
+    width: 17px;
+    height: 17px;
+    position: absolute;
+    
+    transform: translateY(52px);
+    margin-left: 340px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+.address-redaction2 {
+    width: 17px;
+    height: 17px;
+    position: absolute;
+    
+    transform: translateY(48px);
+    margin-left: 138px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+.address-redaction3 {
+    width: 17px;
+    height: 17px;
+    position: absolute;
+    
+    transform: translateY(14px);
+    margin-left: 138px;
+    cursor: pointer;
+}
+
+.address-redaction4 {
+    width: 17px;
+    height: 17px;
+    position: absolute;
+    
+    transform: translateY(14px);
+    margin-left: 340px;
+    cursor: pointer;
+}
+.input3 {
+    color: #8E8E8E;
+    background: #D6D6D6;
+    border: none;
+    border-radius: 15px;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 500;
+    font-size: 15px;
+    padding: 14px;
+
+    width: 164px;
+    height: 45px;
+}
+
+
+/* --------------- */
+
+.order-right {
+    width: 444px;
+}
+
+.order-result {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 513px;
+}
+
+.all-order {
+    background: #FFFFFF;
+    border-radius: 30px;
+    padding: 18px;
+}
+
+.all-order-heading {
+    padding-bottom: 16px;
+}
+
+.all-order-heading > p {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+    font-size: 20px;
+}
+
+.all-order-things {
+    display: grid;
+    gap: 8px;
+}
+
+.thing1 {
+    display: flex;
+    justify-content: space-between;
+}
+
+.things-div {
+    display: grid;
+    gap: 10px;
+    justify-content: end;
+}
+
+.thing2 {
+    display: flex;
+    justify-content: space-between;
+    width: 316px;
+}
+
+.thing1 > p {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 500;
+    font-size: 15px;
+}
+
+.thing2 > p {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 500;
+    font-size: 15px;
+}
+
+/* ------------ */
+
+.payment-metod {
+    background: #FFFFFF;
+    border-radius: 30px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 127px;
+
+}
+
+.payment-text {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+    font-size: 20px;
+}
+
+.text-img {
+    display: flex;
+    justify-content: space-between;
+}
+
+.text-img1 {
+    width: 150px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.visa-img {
+    width: 17px;
+    height: 16px;
+}
+
+.text1 {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 500;
+    font-size: 15px;
+}
+
+.arrow-down {
+    width: 14px;
+    height: 8px;
+
+    cursor: pointer;
+}
+
+.text-img-photo2 {
+    width: 14px;
+    height: 14px;
+    margin-top: 1px;
+}
+
+.text2 {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 500;
+    font-size: 15px;
+    color: #838383;
+}
+
+.arrow-right {
+    width: 10px;
+    height: 6px;
+    transform: rotate(-90deg);
+
+    cursor: pointer;
+}
+
+/* ----- */
+
+.tel-number {
+    height: 124px;
+    background: #FFFFFF;
+    border-radius: 30px;
+    padding: 13px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.tel-number > div {
+    display: flex;
+}
+
+.address-redactionn {
+    width: 17px;
+    height: 17px;
+    position: absolute;
+    
+    margin-left: 384px;
+    margin-top: 14px;
+
+    cursor: pointer;
+}
+
+.tel-number > p {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+    font-size: 17px;
+}
+
+.tel-number-input {
+    color: #8E8E8E;
+    background: #D6D6D6;
+    border: none;
+    border-radius: 15px;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 500;
+    font-size: 15px;
+    padding: 14px;
+
+
+    width: 418px;
+    height: 45px;
+}
+
+/* ---- */
+
+.finish-order {
+    width: 447px;
+    height: 45px;
+}
+
+.to-finish-order {
+    width: 447px;
+    height: 45px;
+    border-radius: 15px;
+    background: #101010;
+    color: #FFFFFF;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 500;
+    font-size: 15px;
+
+    border: none;
+    cursor: pointer;
+}
+
+.to-finish-order:hover {
+    width: 448px;
+    height: 46px;
+    border-radius: 15px;
+    background: #101010;
+    color: #FFFFFF;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 500;
+    font-size: 15px;
+
+    border: none;
+    cursor: pointer;
+    transition: all 0.1s;
+}
+
+/* =================== */
+
+.making-an-order-finish {
+    display: grid;
+    justify-content: center;
+    align-items: center;
+
+    height: 472px;
+}
+
+
+.making-an-order-finish-text {
+    width: 730px;
+    height: 95px;
+    background: #FFFFFF;
+    border-radius: 30px;
+    display: grid;
+    align-items: center;
+}
+
+.making-an-order-finish-text > p {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+    font-size: 17px;
+    text-align: center;
+    color: #1C1C27;
+}
